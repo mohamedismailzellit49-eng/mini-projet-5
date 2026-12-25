@@ -1,0 +1,100 @@
+body {
+  background-color: #e6eef7;
+  color: #1b2340;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Scores : deux boîtes côte à côte (Flexbox) */
+.scores {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.score {
+  flex: 1;
+  background-color: white;
+  border: 3px solid #1b2340;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.nombre {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* Boutons de choix : trois boutons côte à côte */
+.choix {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.choix button {
+  flex: 1;
+  background-color: #ffc93c;
+  color: #1b2340;
+  border: 3px solid #1b2340;
+  border-radius: 10px;
+  padding: 15px 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Animation CSS : le bouton se secoue quand on passe dessus */
+.choix button:hover {
+  animation: secouer 0.5s;
+}
+
+@keyframes secouer {
+  0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(-8deg); }
+  50%  { transform: rotate(8deg); }
+  75%  { transform: rotate(-8deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Résultat */
+.resultat {
+  background-color: white;
+  border: 3px solid #1b2340;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+#message {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.reset {
+  background-color: #1b2340;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Historique */
+.historique {
+  text-align: left;
+  margin-top: 20px;
+}
+
+/* Petits écrans */
+@media (max-width: 400px) {
+  .choix button {
+    font-size: 15px;
+  }
+}

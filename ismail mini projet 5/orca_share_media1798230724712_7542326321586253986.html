@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pierre – Feuille – Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Pierre – Feuille – Ciseaux</h1>
+    <p>Le premier à 5 points gagne la partie.</p>
+
+    <!-- Scores -->
+    <section class="scores">
+      <div class="score">
+        <p>Toi</p>
+        <p class="nombre" id="score-joueur">0</p>
+      </div>
+      <div class="score">
+        <p>Ordinateur</p>
+        <p class="nombre" id="score-ordi">0</p>
+      </div>
+    </section>
+
+    <!-- Boutons de choix -->
+    <section class="choix">
+      <button onclick="jouer('pierre')">✊ Pierre</button>
+      <button onclick="jouer('feuille')">✋ Feuille</button>
+      <button onclick="jouer('ciseaux')">✌️ Ciseaux</button>
+    </section>
+
+    <!-- Résultat -->
+    <section class="resultat">
+      <p id="duel">Fais ton choix pour commencer.</p>
+      <p id="message"></p>
+    </section>
+
+    <button class="reset" onclick="reinitialiser()">Réinitialiser</button>
+
+    <!-- Historique -->
+    <section class="historique">
+      <h2>Historique</h2>
+      <ul id="historique"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
